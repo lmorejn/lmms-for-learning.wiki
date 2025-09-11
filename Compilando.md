@@ -1,5 +1,3 @@
-En dependencia de tu Sistema Operativo, consulta aquí las dependencias que necesitas instalar para que puedas compilar el proyecto. [[Dependencias por SO]]
-
 ## Contenido
 * [Dependencias](#dependencias)
    * [Instalación Exprés de Dependencias](#instalacion-expres-de-dependencias)
@@ -19,23 +17,21 @@ En dependencia de tu Sistema Operativo, consulta aquí las dependencias que nece
 ## Dependencias
 
 Vas a necesitar algunos paquetes que no vienen incluidos en el proyecto para poder compilar. Dado que la mayoría de computadoras ofrecen la opción de descargar estas bibliotecas a través de repositorios de paquetes, te recomendamos que empieces por la [Guía Rápida de Dependencias](#guia-rapida-de-dependencias) para la mayoría de los casos.
-En caso de que estés usando Windows (donde realmente no existen gestores de paquetes) para compilar LMMS, te recomendamos usar [vcpkg](https://vcpkg.io/en/index.html).
+En caso de que estés usando **Windows** (donde realmente no existen gestores de paquetes) para compilar LMMS, te recomendamos usar [vcpkg](https://vcpkg.io/en/index.html).
 * Si tienes alguna duda, pregúntanos en el canal `#support` en [Discord](https://lmms.io/chat).
 * Si algún paquete no está disponible para tu plataforma, puede que tengas que [instalarlo manualmente](#dependencias-detalladas).
 
 ### Instalación Exprés de Dependencias
-Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti.
+Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti. 
 
-Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source).
-
-*Linux*
+**Linux**
 * [Arch | Manjaro](dependencies-arch)
 * [Debian](dependencies-debian)
 * [Fedora](dependencies-fedora)
 * [Ubuntu | Mint](dependencies-ubuntu)
 * [openSUSE](dependencies-opensuse)
 
-*Otros sistemas operativos*
+**Otros sistemas operativos**
 * [macOS](dependencies-macos)
 * [Windows](dependencies-windows)
    * [Compilar cruzado en Linux usando MinGW](dependencies-windows#linux-cross-compile)
@@ -43,6 +39,8 @@ Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo v
    * [Compilar usando MSVC](dependencies-windows#windows-msvc)
 
 ¿Falta alguna plataforma? Añádela [así](dependencies-foobar).
+
+* Se requiere Qt 5.9+ en la rama `master`. Si usas **Linux** y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source).
 
 ### Instalación Manual de Dependencias
 Alternativamente, puedes descargar y compilar cada dependencia manualmente. Esto solo se recomienda para usuarios avanzados.
