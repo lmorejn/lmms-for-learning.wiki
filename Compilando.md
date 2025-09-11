@@ -18,23 +18,24 @@ En dependencia de tu Sistema Operativo, consulta aquí las dependencias que nece
 
 ## Dependencias
 
-Los siguientes paquetes son necesarios para compilar. Dado que la mayoría de escritorios ofrecen estas bibliotecas a través de repositorios de paquetes, recomendamos usar el [Inicio rápido de dependencias](#inicio-rápido-de-dependencias) para la mayoría de los casos.
-En caso de que estés usando Windows para compilar LMMS, donde realmente no existen gestores de paquetes, recomendamos usar [vcpkg](https://vcpkg.io/en/index.html)
+Vas a necesitar algunos paquetes para compilar. Dado que la mayoría de computadoras ofrecen estas bibliotecas a través de repositorios de paquetes, recomendamos usar el [Guía Rápida de Dependencias](#guia-rapida-de-dependencias) para la mayoría de los casos.
+En caso de que estés usando Windows para compilar LMMS, donde realmente no existen gestores de paquetes, recomendamos usar [vcpkg](https://vcpkg.io/en/index.html).
+* Si tienes alguna duda, pregúntanos en el canal `#support` en [Discord](https://lmms.io/chat).
+* Si algún paquete no está disponible para tu plataforma, puede que tengas que [instalarlo manualmente](#dependencias-detalladas).
 
-Si te atascas, pregunta en el canal `#support` en [Discord](https://lmms.io/chat).
-
-Si un paquete no está disponible para tu plataforma, puede que necesites [instalarlo manualmente](#dependencias-detalladas).
-
-### Inicio rápido de dependencias
+### Guía Rápida de Dependencias
 Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti.
 
-Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo incluye versiones antiguas de Qt, instala Qt usando el instalador oficial en https://www.qt.io/download-open-source.
+Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source).
 
-* [Ubuntu | Mint](dependencies-ubuntu)
+*Linux*
+* [Arch | Manjaro](dependencies-arch)
 * [Debian](dependencies-debian)
 * [Fedora](dependencies-fedora)
+* [Ubuntu | Mint](dependencies-ubuntu)
 * [openSUSE](dependencies-opensuse)
-* [Arch | Manjaro](dependencies-arch)
+
+*Otros sistemas operativos*
 * [macOS](dependencies-macos)
 * [Windows](dependencies-windows)
    * [Compilar cruzado en Linux usando MinGW](dependencies-windows#linux-cross-compile)
