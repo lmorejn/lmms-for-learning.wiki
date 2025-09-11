@@ -34,9 +34,7 @@ Ahora es momento de encontrar la parte del código de LMMS relacionada con tu me
     - **Desarrollo de plugins** para instrumentos o efectos.  
     - **Internos de Automatización** para mejoras de automatización.  
 
-**5. Implementa tu mejora**  
-
-¡Es hora de ponerse manos a la obra!
+**5. Implementa tu mejora**: ¡Es hora de ponerse manos a la obra!
 
   * Tus cambios deben seguir las convenciones de codificación de LMMS.  
     - Esto incluye escribir buenos comentarios para:  
@@ -73,7 +71,4 @@ Una vez que tus cambios funcionen en tu copia local, es momento de compartirlos.
     - Cuando esté listo para revisión, etiqueta como "needs code review" y "needs style review".  
   * Tus cambios se revisarán conforme a esta guía. Si quieres que este paso sea más rápido, ¡puedes ayudar revisando los PR de otros!  
 
-**8. ¡Celebra!**  
-
-Puede que recibas algunos comentarios sobre cambios que debas hacer primero. Aun así, has avanzado mucho, así que date una palmada en la espalda.  
-¡Una vez resueltos los problemas de tu pull request, se podrá fusionar y LMMS será mejor gracias a ti! :)
+**8. ¡Celebra!**: Puede que recibas algunos comentarios sobre cambios que debas hacer primero. Aun así, has avanzado mucho, así que date una palmada en la espalda. ¡Una vez resueltos los problemas de tu pull request, se podrá fusionar y LMMS será mejor gracias a ti! :)
