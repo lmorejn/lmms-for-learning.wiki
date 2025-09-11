@@ -1,5 +1,5 @@
 ## Comenzando
- * [[Clonando el código fuente|Accediendo al repositorio git]]
+ * [[Clonando el código fuente|Clonando el código fuente]]
  * [[Compilando]]  
  * [[Preguntas frecuentes]]
 
