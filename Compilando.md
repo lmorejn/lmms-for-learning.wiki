@@ -90,12 +90,19 @@ Alternativamente, puedes descargar y compilar cada dependencia manualmente. Esto
 Antes de preparar el entorno de compilación, debes tener una copia de la [`rama`](../branches) del código fuente*.
 ```bash
 # clonar la rama "master" (por ejemplo "stable-1.2", etc)
-git clone --recurse-submodules -b master https://github.com/lmms/lmms
+`git clone --recurse-submodules -b master https://github.com/lmms/lmms`
 
 ## Clonando el Código Fuente
+
+
 ## El Entorno de Compilación
+
+
 ## Compilando
+
+
 ## Depurando
+
 Depurar (debug) LMMS requiere que se vuelva a ejecutar el comando `cmake`, pero con los símbolos de depuración activados. Aquí tienes un [[tutorial exhaustivo]].
 
 ## Empaquetando
