@@ -5,10 +5,10 @@
 
 ## Involúcrate
 
- * [[Contribuir paso a paso]]
+ * [[¿Cómo contribuyo?: Una guía paso a paso]]
  * [Rastreador de incidencias](../issues)
- * [[Reportar incidencias]]
- * [[Crear una localización]]
+ * [[Reportar problemas]]
+ * [[Ayudar con la traducción]]
  * [[Probar Pull Requests]]
  * [[Revisar Pull Requests]]
  * [[Convertirse en programador]]
@@ -17,11 +17,11 @@
 
 ## Comienza a programar
 
- * [[Guías sobre estilo de codificación|Convenciones de codificación]]  
+ * [[Normas de estilo para el código|Convenciones de codificación]]  
  * [[Desarrollo de complementos]] (GitBook: [Instrumentos y Efectos](https://docs.lmms.io/developer-guides/core/instruments-and-effects))
  * Componentes de la interfaz de usuario [Temas](https://github.com/LMMS/lmms/wiki/Becoming-a-Theme-Developer), (GitBook: [Componentes GUI](https://docs.lmms.io/developer-guides/gui/))
- * [[Internos de Automatización]] (GitBook: [Controlando la reproducción](https://docs.lmms.io/developer-guides/core/controlling-playback))
- * [[Arquitectura central|Arquitectura de LMMS]] (GitBook: [Estructura central](https://docs.lmms.io/developer-guides/core))
+ * [[Los mecanismos de automatización]] (GitBook: [Controlando la reproducción](https://docs.lmms.io/developer-guides/core/controlling-playback))
+ * [[Arquitectura de LMMS|Arquitectura de LMMS]] (GitBook: [Estructura central](https://docs.lmms.io/developer-guides/core))
  * [Resumen de widgets](https://github.com/LMMS/lmms/wiki/widget-overview)
  * [[Generar documentación con Doxygen]]
  * [[Pruebas unitarias]]
@@ -36,5 +36,3 @@
 ## Soporte
  * [Guía de resolución de problemas](Troubleshooting)
  * [Rastreador de incidencias](https://github.com/LMMS/lmms/issues)
-
-# También puedes elegir una página en el panel de la derecha.
