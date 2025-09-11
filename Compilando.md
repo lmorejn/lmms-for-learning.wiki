@@ -24,11 +24,11 @@ En caso de que estés usando **Windows** (donde realmente no existen gestores de
 ### Instalación Exprés de Dependencias
 Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti. 
 
-**Linux**
-* [Arch | Manjaro](dependencies-arch)
+**Linux:**
+* [Arch y Manjaro](dependencies-arch)
 * [Debian](dependencies-debian)
 * [Fedora](dependencies-fedora)
-* [Ubuntu | Mint](dependencies-ubuntu)
+* [Ubuntu y Mint](dependencies-ubuntu)
 * [openSUSE](dependencies-opensuse)
 
 **Otros sistemas operativos**
@@ -38,9 +38,9 @@ Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bib
    * [Compilar usando MSYS2](dependencies-windows#windows-msys2)
    * [Compilar usando MSVC](dependencies-windows#windows-msvc)
 
-¿Falta alguna plataforma? Añádela [así](dependencies-foobar).
+¿Estás trabajando en alguna otra plataforma? Lee [esto](dependencies-foobar) para a añadirla.
 
-* Se requiere Qt 5.9+ en la rama `master`. Si usas **Linux** y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source).
+* _Se requiere Qt 5.9+ en la rama `master`. Si usas **Linux** y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source)._
 
 ### Instalación Manual de Dependencias
 Alternativamente, puedes descargar y compilar cada dependencia manualmente. Esto solo se recomienda para usuarios avanzados.
