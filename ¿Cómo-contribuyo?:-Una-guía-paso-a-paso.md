@@ -3,7 +3,7 @@ Esta guía ofrece una visión general de los pasos para contribuir al desarrollo
 
 ## El proceso  
 
-**0. Conéctate con nuestra comunidad**: En el canal #devtalk del Discord de LMMS puedes hacer preguntas o discutir temas relacionados con el desarrollo del proyecto.
+**0. Conéctate con nuestra comunidad**: En el canal #devtalk del [Discord de LMMS](https://discord.gg/lmms-203559236729438208) puedes hacer preguntas o discutir temas relacionados con el desarrollo del proyecto.
 
 **1. Elije en qué quieres trabajar**: Ya sea implementando una función nueva o corrigiendo de errores, necesitas saber exactamente cómo quieres mejorar LMMS. Hay muchos problemas existentes entre los que puedes empezar a trabajar, y algunos de ellos son buenos para principiantes. Si sabes en qué área de LMMS quieres trabajar, puedes comprobar si hay un meta-issue relevante y escoger algo de ahí. Si tienes algo específico en mente y no existe un issue para ello, puedes seguir esta guía y abrir uno tú mismo.  
 
