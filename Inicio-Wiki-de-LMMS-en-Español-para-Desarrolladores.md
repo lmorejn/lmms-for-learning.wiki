@@ -1,3 +1,5 @@
+# Wiki de LMMS en Español para Desarrolladores
+
 ## Comenzando
  * [[Clonando el código fuente|Clonando el código fuente]]
  * [[Compilando]]  
