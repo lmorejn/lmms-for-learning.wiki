@@ -1,1 +1,1 @@
-- [[Inicio|Wiki de LMMS en Español]]
+- [[Inicio|Inicio]]
