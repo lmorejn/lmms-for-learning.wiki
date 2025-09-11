@@ -1,1 +1,1 @@
-TODO
+En dependencia de tu Sistema Operativo, consulta aquí las dependencias que necesitas instalar para que puedas compilar el proyecto. [[Dependencias por SO]]
