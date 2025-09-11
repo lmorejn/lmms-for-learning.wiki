@@ -22,7 +22,7 @@ En caso de que estés usando **Windows** (donde realmente no existen gestores de
 * Si algún paquete no está disponible para tu plataforma, puede que tengas que [instalarlo manualmente](#dependencias-detalladas).
 
 ### Instalación Exprés de Dependencias
-Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti. 
+Recomendadísimo empezar por aquí, te va a hacer la vida más fácil. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes, échales un vistazo y trabaja con las que se ajusten a ti. 
 
 **Linux:**
 * [Arch y Manjaro](dependencies-arch)
@@ -96,4 +96,6 @@ git clone --recurse-submodules -b master https://github.com/lmms/lmms
 ## El Entorno de Compilación
 ## Compilando
 ## Depurando
+Depurar (debug) LMMS requiere que se vuelva a ejecutar el comando `cmake`, pero con los símbolos de depuración activados. Aquí tienes un [[tutorial exhaustivo]].
+
 ## Empaquetando
