@@ -2,7 +2,7 @@ En dependencia de tu Sistema Operativo, consulta aquí las dependencias que nece
 
 ## Contenido
 * [Dependencias](#dependencias)
-   * [Inicio rápido de dependencias](#inicio-rápido-de-dependencias)
+   * [Instalación Exprés de Dependencias](#instalacion-expres-de-dependencias)
    * [Avanzado - La cadena de herramientas de compilación](#cadena-de-herramientas)
    * [Avanzado - El compilador](#compilador)
    * [Avanzado - Las bibliotecas](#bibliotecas)
@@ -23,7 +23,7 @@ En caso de que estés usando Windows para compilar LMMS, donde realmente no exis
 * Si tienes alguna duda, pregúntanos en el canal `#support` en [Discord](https://lmms.io/chat).
 * Si algún paquete no está disponible para tu plataforma, puede que tengas que [instalarlo manualmente](#dependencias-detalladas).
 
-### Guía Rápida de Dependencias
+### Instalación Exprés de Dependencias
 Recomendado. Cada plataforma requiere un [compilador](#compilador) y varias [bibliotecas](#bibliotecas). Hemos seleccionado las configuraciones más comunes para ti.
 
 Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo viene con versiones antiguas de Qt, instala Qt usando el instalador oficial (en https://www.qt.io/download-open-source).
@@ -44,7 +44,7 @@ Se requiere Qt 5.9+ en la rama `master`. Si usas Linux y tu distribución solo v
 
 ¿Falta alguna plataforma? Añádela [así](dependencies-foobar).
 
-### Dependencias detalladas
+### Instalación Manual de Dependencias
 Alternativamente, puedes descargar y compilar cada dependencia manualmente. Esto solo se recomienda para usuarios avanzados.
 
 #### Cadena de herramientas de compilación
