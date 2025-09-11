@@ -4,13 +4,13 @@
    * [Avanzado - La cadena de herramientas de compilación](#cadena-de-herramientas)
    * [Avanzado - El compilador](#compilador)
    * [Avanzado - Las bibliotecas](#bibliotecas)
-* [Clonar código fuente](#clonar-código-fuente)
-* [Entorno de compilación](#entorno-de-compilación)
+* [Clonando el Código Fuente](#clonar-código-fuente)
+* [El Entorno de Compilación](#entorno-de-compilación)
    * [Inicio rápido con CMake](#inicio-rápido-cmake)
-   * [Avanzado - Opciones de compilación](#opciones-de-compilación)
-* [Compilar](#compilar)
-* [Depurar](#depurar)
-* [Empaquetar](#empaquetar)
+   * [Avanzado - Opciones de Compilación](#opciones-de-compilación)
+* [Compilando](#compilar)
+* [Depurando](#depurar)
+* [Empaquetando](#empaquetar)
 
 <br><!-- End Section --><br>
 
@@ -91,3 +91,9 @@ Antes de preparar el entorno de compilación, debes tener una copia de la [`rama
 ```bash
 # clonar la rama "master" (por ejemplo "stable-1.2", etc)
 git clone --recurse-submodules -b master https://github.com/lmms/lmms
+
+## Clonando el Código Fuente
+## El Entorno de Compilación
+## Compilando
+## Depurando
+## Empaquetando
