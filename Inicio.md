@@ -8,13 +8,13 @@
 ## Involúcrate
 
  * [[¿Cómo contribuyo?: Una guía paso a paso]]
- * [Rastreador de incidencias](../issues)
- * [[Reportar problemas]]
+ * [Rastrear incidencias](../issues)
+ * [[Reportar un problema]]
  * [[Ayudar con la traducción]]
  * [[Probar Pull Requests]]
  * [[Revisar Pull Requests]]
- * [[Convertirse en programador]]
- * [[Convertirse en desarrollador de temas]]
+ * [[Conviérte en desarrollador]]
+ * [[Conviérte en creador de temas]]
  * ... más recursos disponibles [aquí](https://lmms.io/get-involved/)
 
 ## Comienza a programar
