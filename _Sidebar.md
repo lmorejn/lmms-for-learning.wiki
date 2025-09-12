@@ -1,2 +1,3 @@
 - [[Inicio|Inicio]]
 - [¿Cómo Contribuyo? Una Guía Paso a Paso](https://github.com/lmorejn/lmms-for-learning/wiki/%C2%BFC%C3%B3mo-contribuyo%3F-Una-gu%C3%ADa-paso-a-paso)
+- [[Compilando LMMS]]
