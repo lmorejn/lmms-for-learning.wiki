@@ -2,7 +2,7 @@
 
 _New Menu_
  * [[Preguntas Frecuentes (FAQ)]]
----
+
 ## Empezando
  * [[¿Cómo Contribuyo? Una Guía Paso a Paso]]
  * [[Clonando el Código Fuente]] 
