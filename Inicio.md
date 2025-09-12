@@ -1,5 +1,21 @@
 # Wiki de LMMS en Español para Desarrolladores
 
+_New Menu_
+ * [[Preguntas Frecuentes (FAQ)]]
+---
+## Empezando
+ * [[¿Cómo Contribuyo?: Una Guía Paso a Paso]]
+ * [[Clonando el Código Fuente]] 
+ * [[Compilando LMMS]]
+
+## Aportando al Proyecto
+ * [[Reportando Problemas]]
+ * [[Ayudando a Traducir LMMS]]
+ * [[Creando Temas para la IU]]
+***
+
+
+
 ## Comenzando
  * [[Clonando el código fuente|Clonando el código fuente]]
  * [[Compilando]]  
