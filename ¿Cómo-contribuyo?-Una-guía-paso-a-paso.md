@@ -1,9 +1,8 @@
-Si quieres ayudar a desarrollar LMMS, has llegado al lugar indicado.  
-Esta guía ofrece una visión general de los pasos para contribuir al desarrollo de LMMS y enlaza con recursos útiles para cada paso del camino.
+_Si quieres ayudar a desarrollar **LMMS**, has llegado al lugar indicado. Esta guía ofrece una visión general de los pasos que tienes que seguir para comenzar a contribuir al desarrollo de LMMS._
 
-## El proceso  
+## Los Pasos 
 
-**0. Conéctate con nuestra comunidad**: En el canal #devtalk del [Discord de LMMS](https://discord.gg/lmms-203559236729438208) puedes hacer preguntas o discutir temas relacionados con el desarrollo del proyecto.
+**0. Conéctate con nuestra comunidad**: Primero que nada únete a nuestro Discord. En el canal #devtalk del  puedes hacer preguntas o discutir temas relacionados con el desarrollo del proyecto. [Discord de LMMS](https://discord.gg/lmms-203559236729438208).
 
 **1. Elije en qué quieres trabajar**: Ya sea implementando una función nueva o corrigiendo de errores, necesitas saber exactamente cómo quieres mejorar LMMS. Hay muchos problemas existentes entre los que puedes empezar a trabajar, y algunos de ellos son buenos para principiantes. Si sabes en qué área de LMMS quieres trabajar, puedes comprobar si hay un meta-issue relevante y escoger algo de ahí. Si tienes algo específico en mente y no existe un issue para ello, puedes seguir esta guía y abrir uno tú mismo.  
 
@@ -11,8 +10,8 @@ Esta guía ofrece una visión general de los pasos para contribuir al desarrollo
 
 **3. Configura tu IDE**: Para empezar a programar, necesitas configurar un entorno adecuado para el desarrollo de LMMS. Aquí te recomendamos que virtualices Linux si estas usando algún otro sistema operativo. Windows es muy popular pero es muchísimos desarrolladores dicen que les es más fluido compilar usando Linux. Si este es tu caso y quieres desarrollar en Linux, vas a necesitar instalar una software de virtualización como VirtualBox de Oracle [VirtualBox de Oracle (VBox)](https://www.virtualbox.org/wiki/Downloads).  
     Algunos puntos a tener en cuenta al usar una máquina virtual. Te recomendamos por lo menos 30 GB de almacenamiento para que tengas una buena experiencia de desarrollo, aunque VBox también ofrece la opción de que la cantidad de almacenamiento se ajuste dinámicamente según se necesite. Es probable que tu portapapeles no funcione entre el host y el invitado, aquí hay algunas soluciones:  
-        * Usa una cuenta de correo común. Puedes enviarte fragmentos de código o texto de un lado a otro y usarlos en host/invitado según necesites.  
-        * Otra solución es configurar una carpeta compartida y copiar/pegar con un archivo de texto dentro de esa carpeta compartida.  
+* Usa una cuenta de correo común. Puedes enviarte fragmentos de código o texto de un lado a otro y usarlos en host/invitado según necesites.  
+* Otra solución es configurar una carpeta compartida y copiar/pegar con un archivo de texto dentro de esa carpeta compartida.  
 
   * Configurar el IDE:  
     - Esto es opcional, puedes usar algo tan simple como vim o gedit y la terminal para trabajar y compilar el código.  
@@ -60,7 +59,7 @@ Revisa los siguientes puntos para que tu revisión pase:
     - Los commits que no compilan o que corrigen commits anteriores deben unirse (squash).  
     - Los mensajes de commit serán visibles incluso después de la fusión. Cambia los mensajes poco informativos por algo significativo.  
 
-**7. Crea un pull request ("PR") y espera revisiones**  
+**7. Crea un pull request ("PR") y espera a que te lo revisemos**  
 
 Una vez que tus cambios funcionen en tu copia local, es momento de compartirlos.
 
