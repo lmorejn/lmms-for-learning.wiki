@@ -1,23 +1,24 @@
-## Git anónimo
-
-Suponiendo que tienes Git instalado, primero debes obtener una copia del repositorio Git:
+## Git Anónimo
+Asumiendo que tienes Git instalado en tu computadora, primero debes obtener una copia del repositorio Git:
 
 `git clone --recursive https://github.com/LMMS/lmms.git`
 
-Esto clonará la rama master, que puede ser inestable y tener errores.
+Esto clonará la rama `master`, que puede ser inestable y tener errores, porque es la rama que encabeza la innovación en LMMS. Si deseas cambiar a la rama estable actual `stable-1.2`:
 
-Si deseas cambiar a la rama estable actual (para compilar LMMS por tu cuenta):
+```bash
+cd lmms
+git checkout stable-1.2
+```
 
-`cd lmms`
-`git checkout stable-1.2`
-
-Para obtener instrucciones sobre cómo compilar LMMS, visita Compilando.
+Para obtener instrucciones sobre cómo compilar LMMS, visita [[Compilando]].
 
 Si quieres actualizar tu copia simplemente escribe:
 
-`git remote update`
-`git pull`
-`git submodule update --init --recursive`
+```bash
+git remote update
+git pull
+git submodule update --init --recursive
+```
 
 dentro del directorio lmms. El primer paso normalmente se puede omitir.
 
